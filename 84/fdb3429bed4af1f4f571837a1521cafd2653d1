@@ -1,0 +1,23 @@
+app/layout.tsx
+  s_07d745f61a1aa5::t_732d45d496cbf9 33,75,81
+app/page.tsx
+  s_07d745f61a1aa5::t_82c1db1672e904 17-20,107,132
+lib/schema.ts
+  s_07d745f61a1aa5::t_5b3149a9f196ad 31,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "84fdb3429bed4af1f4f571837a1521cafd2653d1",
+  "prompts": {},
+  "sessions": {
+    "s_07d745f61a1aa5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad382b79-7040-46c4-b26d-4534fb51294b",
+        "model": "unknown"
+      },
+      "human_author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
