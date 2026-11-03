@@ -1,0 +1,33 @@
+components/ContactForm.tsx
+  s_07d745f61a1aa5::t_285df6f20e95a0 49,107
+app/layout.tsx
+  s_07d745f61a1aa5::t_483a58f7afb20d 2,13,15-16,90
+tailwind.config.ts
+  s_07d745f61a1aa5::t_483a58f7afb20d 20-21
+app/globals.css
+  s_07d745f61a1aa5::t_483a58f7afb20d 13-16,25
+  s_07d745f61a1aa5::t_84034c9311162a 341-468
+components/Navbar.tsx
+  s_07d745f61a1aa5::t_285df6f20e95a0 10-11,13,45,59-60,74,79,110,120
+components/FaqSection.tsx
+  s_07d745f61a1aa5::t_1748d078c993eb 6,10-13,17,20-21,24,28
+app/page.tsx
+  s_07d745f61a1aa5::t_a11babc7d4de19 1,7,12,14-45,48-52,55-56,58,62-67,70-76,79-85,88-89,94,97-114,117-138,142-155,157-158,160,162-164,166-185,188-196,198-199,204-216,218-223,228-237,239-241,243,247,251-261,263
+  s_07d745f61a1aa5::t_8a57f5cddea00d 57,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "51f6386a3b4a20bbae06962dca9579cde9a42934",
+  "prompts": {},
+  "sessions": {
+    "s_07d745f61a1aa5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad382b79-7040-46c4-b26d-4534fb51294b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
