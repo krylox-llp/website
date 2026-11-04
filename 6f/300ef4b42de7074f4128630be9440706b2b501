@@ -1,0 +1,43 @@
+app/layout.tsx
+  s_2e492405021339::t_637fd1c57e6635 2-3,21,63,69,77
+app/page.tsx
+  s_2e492405021339::t_ee93c4f0d5a372 1,6,8,13,15-46,49-53,56-60,63-68,71-77,80-86,89-90,96,99-116,119-121,123-140,144-157,159-160,162,164-166,168-187,190-198,200-201,206-218,220-225,230-239,241-243,245,249,253-263,265
+components/MLOpsAssessment.tsx
+  s_2e492405021339::t_7f75bd88609a8b 110-111,357,403,452,516,519,581,584,597,599,608-609,614,658,695,709,729,732,746,752-753,782,793
+lib/schema.ts
+  s_2e492405021339::t_dfc4481f32145b 31,83
+app/globals.css
+  s_2e492405021339::t_f13cecf7727bf7 11-16,25,30,72,105,108,115,135,138,144,153,175-176,195,339,341-484
+components/ContactForm.tsx
+  s_2e492405021339::t_bf7052324eb875 49,107,117
+components/CookieBanner.tsx
+  s_2e492405021339::t_67037c4879b32a 45,56,60
+components/FaqSection.tsx
+  s_2e492405021339::t_b2754a20bd22d1 6,10-13,17,20-21,24,28
+components/Footer.tsx
+  s_2e492405021339::t_c01c831bfbf674 13,18,20,23,25,29,31
+components/Navbar.tsx
+  s_2e492405021339::t_e81e08f0dfb412 10-11,13,45,59-61,65,74,79,84,110,120
+package-lock.json
+  s_2e492405021339::t_7ce3a380788062 14,1756-1764
+package.json
+  s_2e492405021339::t_ef00a15a030e53 15
+tailwind.config.ts
+  s_2e492405021339::t_0024dae6e72d44 20-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6f300ef4b42de7074f4128630be9440706b2b501",
+  "prompts": {},
+  "sessions": {
+    "s_2e492405021339": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c479b008-3fed-47b2-923c-dc16c623fbef",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
