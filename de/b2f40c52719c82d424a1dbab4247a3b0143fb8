@@ -1,0 +1,36 @@
+app/globals.css
+  h_aaadf2e6c798e3 11-16,25,30,72,105,108,115,135,138,144,153,175-176,195,339,352,356,367,384-385,388,390,393-394,406-421,426,454,464-465
+app/layout.tsx
+  h_aaadf2e6c798e3 2-3,77
+app/page.tsx
+  h_aaadf2e6c798e3 6,95,152-153
+components/ContactForm.tsx
+  h_aaadf2e6c798e3 117
+components/CookieBanner.tsx
+  h_aaadf2e6c798e3 45,56,60
+components/FaqSection.tsx
+  h_aaadf2e6c798e3 24
+components/Footer.tsx
+  h_aaadf2e6c798e3 13,18,20,23,25,29,31
+components/MLOpsAssessment.tsx
+  h_aaadf2e6c798e3 110-111,357,403,452,516,519,581,584,597,599,608-609,614,658,695,709,729,732,746,752-753,782,793
+components/Navbar.tsx
+  h_aaadf2e6c798e3 61,65,84,110
+package-lock.json
+  h_aaadf2e6c798e3 14,1756-1764
+package.json
+  h_aaadf2e6c798e3 15
+tailwind.config.ts
+  h_aaadf2e6c798e3 20-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "deb2f40c52719c82d424a1dbab4247a3b0143fb8",
+  "prompts": {},
+  "humans": {
+    "h_aaadf2e6c798e3": {
+      "author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
