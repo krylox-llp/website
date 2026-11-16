@@ -1,0 +1,14 @@
+components/Footer.tsx
+  h_aaadf2e6c798e3 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b9e4a890abfa28696f5876446e5d6786c1ff5b8c",
+  "prompts": {},
+  "humans": {
+    "h_aaadf2e6c798e3": {
+      "author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
