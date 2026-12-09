@@ -15,6 +15,11 @@ const darkInput: CSSProperties = {
   transition: "border-color .2s",
 };
 
+const optionStyle = {
+  backgroundColor: "#1f1f1f",
+  color: "#ffffff",
+};
+
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -217,13 +222,15 @@ export default function ContactForm() {
             color: "rgba(255,255,255,0.6)",
           }}
         >
-          <option value="">Select a service…</option>
-          <option>Inference Optimization</option>
-          <option>MLOps Pipeline Design</option>
-          <option>Drift Protection &amp; Monitoring</option>
-          <option>Cloud Cost Optimization</option>
-          <option>Managed GPU Hosting</option>
-          <option>Not sure yet</option>
+          <option value="" style={optionStyle}>
+            Select a service…
+          </option>
+          <option style={optionStyle}>Inference Optimization</option>
+          <option style={optionStyle}>MLOps Pipeline Design</option>
+          <option style={optionStyle}>Drift Protection &amp; Monitoring</option>
+          <option style={optionStyle}>Cloud Cost Optimization</option>
+          <option style={optionStyle}>Managed GPU Hosting</option>
+          <option style={optionStyle}>Not sure yet</option>
         </select>
       </div>
 
