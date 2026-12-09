@@ -2,7 +2,15 @@
 
 > MLOps & AI Inference Optimization Consulting. We make production AI models up to 10x faster and up to 60% cheaper.
 
-Krylox is an engineering-led consultancy specializing in MLOps and AI inference optimization. We embed with client teams, write the code, and own the outcome — from audit to production in weeks.
+Krylox is an engineering-led consultancy specializing in MLOps and AI inference optimization. We embed with client teams, write the code, and own the outcome — from audit to production in weeks. Serving clients across EMEA, UAE, India, and the United States.
+
+## Main pages
+
+- [Home](https://krylox.ai/): Overview of Krylox, our process, GPU hosting, and tech stack
+- [Services](https://krylox.ai/#services): Inference optimization, MLOps pipelines, drift protection, and reproducibility
+- [Blog](https://krylox.ai/blog): Engineering articles on LLM inference, model serving, and MLOps
+- [MLOps Maturity Assessment](https://krylox.ai/mlops-maturity): Free 8-question self-assessment based on the Microsoft MLOps Maturity Model, with a maturity score and roadmap
+- [Contact](https://krylox.ai/#contact): Send an enquiry about your ML stack; we respond within 24 hours
 
 ## Services
 
@@ -11,23 +19,20 @@ Krylox is an engineering-led consultancy specializing in MLOps and AI inference 
 - **Data Drift & Silent Failure Protection**: Live statistical monitoring, prediction logging, and automated redeployment pipelines
 - **Reproducibility Debt Elimination**: Immutable containers, exact dependency pinning, and IaC to eliminate deployment inconsistencies
 
-## Coverage
+## Blog posts
 
-Serving clients across EMEA, UAE, India, and the United States.
-
-## Tools
-
-- **MLOps Maturity Assessment**: A free 8-question self-assessment based on the Microsoft MLOps Maturity Model. Get a maturity score and a concrete roadmap. https://krylox.ai/mlops-maturity
+- [Your LLM Cold Start is Slower Than NASA's Rocket Ignition Sequence](https://krylox.ai/blog/llm-cold-start-optimization)
+- [Why Building LLM Inference Infrastructure Is Harder Than It Looks](https://krylox.ai/blog/why-llm-inference-infra-is-hard)
+- [Deploying a ResNet50 EuroSAT Image Classifier on NVIDIA Triton Inference Server](https://krylox.ai/blog/resnet50-eurosat-triton-deployment)
 
 ## Contact
 
 - Website: https://krylox.ai
 - Email: hello@krylox.ai
-- LinkedIn: https://www.linkedin.com/company/krylox
-- GitHub: https://github.com/krylox-llp
+- [LinkedIn](https://www.linkedin.com/company/krylox)
+- [GitHub](https://github.com/krylox-llp)
 
-## Blog
+## Optional
 
-- https://krylox.ai/blog/llm-cold-start-optimization
-- https://krylox.ai/blog/why-llm-inference-infra-is-hard
-- https://krylox.ai/blog/resnet50-eurosat-triton-deployment
+- [Privacy Policy](https://krylox.ai/privacy)
+- [Terms](https://krylox.ai/terms)

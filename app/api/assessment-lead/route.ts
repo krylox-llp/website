@@ -1,9 +1,21 @@
 import { Resend } from "resend";
 import { NextRequest, NextResponse } from "next/server";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+function getResendClient(): Resend | null {
+  const apiKey = process.env.RESEND_API_KEY;
+  return apiKey ? new Resend(apiKey) : null;
+}
 
 export async function POST(req: NextRequest) {
+  const resend = getResendClient();
+  if (!resend) {
+    console.error("RESEND_API_KEY is not configured.");
+    return NextResponse.json(
+      { error: "Email service is not configured." },
+      { status: 500 },
+    );
+  }
+
   const body = await req.json();
   const { name, email, company, level, levelName, scores } = body;
 
