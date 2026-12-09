@@ -88,7 +88,7 @@ export default function Home() {
               <a href="/mlops-maturity"
                 style={{ display: "inline-flex", alignItems: "center", gap: "9px", background: "var(--red)", color: "white", padding: "14px 28px", fontWeight: 700, fontSize: "14px", textDecoration: "none", fontFamily: "var(--font-ibm-plex-sans)" }}>
                 MLOps assessment
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
               </a>
               <a href="#services"
                 style={{ display: "inline-flex", alignItems: "center", gap: "9px", border: "1.5px solid rgba(255,255,255,0.2)", color: "rgba(255,255,255,0.7)", padding: "14px 26px", fontWeight: 500, fontSize: "14px", textDecoration: "none", fontFamily: "var(--font-ibm-plex-sans)" }}>
