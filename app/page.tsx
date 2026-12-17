@@ -13,10 +13,10 @@ const ContactForm = dynamic(() => import("@/components/ContactForm"));
 /* ── Data ─────────────────────────────────────────── */
 
 const WHY = [
-  { num: "01", title: "Rare specialization", desc: "MLOps and inference optimization is a narrow, technically demanding domain. Most agencies don't go near it." },
+  { num: "01", title: "Rare specialization", desc: "MLOps and inference optimization is a narrow, technically demanding domain. It is the only work we do." },
   { num: "02", title: "Your cloud. Your model.", desc: "BYOC and BYOM, we deploy within your AWS, GCP, or Azure environment, or host on our own GPU fleet. We optimize whatever framework you're running. No migration required." },
   { num: "03", title: "Zero vendor lock-in", desc: "Every system we build uses open standards. No proprietary wrappers, no mandatory subscriptions, no dependencies that require us to stay involved. You own the code and the pipeline." },
-  { num: "04", title: "Results, measured", desc: "Every engagement begins with a baseline and ends with measured results. Up to 10× inference improvement and up to 60% cost reduction, grounded in benchmarks and our team's production experience." },
+  { num: "04", title: "Results, measured", desc: "Every engagement begins with a measured baseline and ends with a before/after report on the same benchmark: latency, throughput, and GPU cost, on your hardware and traffic." },
   { num: "05", title: "Full ownership transfer", desc: "Every engagement ends with complete documentation, team walkthroughs, and runbooks. We measure success by how little you need us after we leave." },
 ];
 
@@ -28,8 +28,8 @@ const PROCESS = [
 ];
 
 const HOSTING_STEPS = [
-  { n: "01", title: "Optimize your model", desc: "We compress and optimize your model for maximum throughput on our GPU fleet, up to 10× faster than a naive deployment." },
-  { n: "02", title: "Deploy to Krylox infrastructure", desc: "Your model runs on our managed GPU fleet with auto-scaling, load balancing, and 99.9% uptime SLA, all handled by Krylox." },
+  { n: "01", title: "Optimize your model", desc: "We compress and optimize your model for throughput on our GPU fleet, benchmarked against your current deployment." },
+  { n: "02", title: "Deploy to Krylox infrastructure", desc: "Your model runs on our managed GPU fleet with auto-scaling, load balancing, and live monitoring, all handled by Krylox." },
   { n: "03", title: "Call your endpoint. Pay per use.", desc: "A simple REST or gRPC endpoint. Plans start from a single day, pay only for what you use, no surprise bills." },
 ];
 
@@ -37,7 +37,7 @@ const HOSTING_BENEFITS = [
   { title: "Zero cloud overhead", desc: "No AWS/GCP accounts, IAM roles, VPCs, or reserved instances to manage. We handle all infrastructure operations." },
   { title: "Cost-efficient at any scale", desc: "Plans start from a single day. No contracts to renegotiate, no capacity to reserve upfront." },
   { title: "Optimized hardware", desc: "Our fleet is tuned for ML inference, not general compute. Your model runs on hardware selected and configured specifically for it." },
-  { title: "99.9% uptime SLA", desc: "Live monitoring, automatic failover, and Krylox on-call for any incident. Production reliability is our responsibility." },
+  { title: "Reliability we own", desc: "Live monitoring and alerting, with Krylox handling incident response. Production reliability is our responsibility." },
 ];
 
 const TECH_ROWS = [
@@ -102,10 +102,10 @@ export default function Home() {
         <div className="rsp-stats-bar" style={{ background: "white", borderBottom: "1px solid var(--border)" }}>
           <div className="rsp-stats-grid">
             {[
-              { num: "10", sup: "×", label: "Faster Inference" },
-              { num: "60", sup: "%", label: "Cost Reduction" },
+              { num: "6", sup: null, label: "Core Services" },
+              { num: "0", sup: null, label: "Vendor Lock-in" },
               { num: "4", sup: null, label: "Regions Served" },
-              { num: "24", sup: "/7", label: "Pipeline Monitoring" },
+              { num: "1", sup: null, label: "Day Minimum Plan" },
             ].map(({ num, sup, label }, i) => (
               <div key={label} className={`reveal${i > 0 ? ` d${i}` : ""}`} style={{ padding: "36px 0", borderRight: i < 3 ? "1px solid var(--border)" : "none", textAlign: "center" }}>
                 <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "42px", fontWeight: 700, color: "var(--black)", lineHeight: 1, marginBottom: "6px", letterSpacing: "-0.04em" }}>
@@ -128,7 +128,7 @@ export default function Home() {
                 <span style={{ width: "16px", height: "1.5px", background: "rgba(255,255,255,0.35)", display: "inline-block" }} />The Reality
               </div>
               <h2 style={{ fontSize: "clamp(36px, 4vw, 58px)", color: "white", marginBottom: "20px" }}>Most production failures<br />aren&apos;t technical.</h2>
-              <p style={{ fontSize: "17px", color: "rgba(255,255,255,0.45)", lineHeight: 1.7, marginBottom: "16px" }}>Zillow lost $500M, not because of bad code, but because a market moved while the model stood still. The gap between research and reliable production is a strategy problem, not a syntax problem.</p>
+              <p style={{ fontSize: "17px", color: "rgba(255,255,255,0.45)", lineHeight: 1.7, marginBottom: "16px" }}>Zillow wrote down <a href="https://www.sec.gov/Archives/edgar/data/1617640/000161764021000087/z-20210930.htm" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline" }}>$304M in a single quarter</a>, not because of bad code, but because a market moved while the model stood still. The gap between research and reliable production is a strategy problem, not a syntax problem.</p>
               <p style={{ fontSize: "17px", color: "rgba(255,255,255,0.45)", lineHeight: 1.7 }}>Krylox closes that gap. Rigorous engineering discipline, applied to your stack.</p>
             </div>
             <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", padding: "36px" }}>

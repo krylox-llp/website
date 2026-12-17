@@ -57,18 +57,8 @@ export default function Image() {
         {/* Stats row */}
         <div style={{ display: "flex", alignItems: "center", gap: 32 }}>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
-            <span style={{ fontSize: 48, fontWeight: 900, color: "#EF4444" }}>10x</span>
-            <span style={{ fontSize: 16, color: "#6B7280", marginTop: 4 }}>Faster Inference</span>
-          </div>
-          <div style={{ width: 1, height: 60, background: "#1F2937" }} />
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
-            <span style={{ fontSize: 48, fontWeight: 900, color: "#EF4444" }}>60%</span>
-            <span style={{ fontSize: 16, color: "#6B7280", marginTop: 4 }}>Lower GPU Cost</span>
-          </div>
-          <div style={{ width: 1, height: 60, background: "#1F2937" }} />
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
-            <span style={{ fontSize: 48, fontWeight: 900, color: "#EF4444" }}>100%</span>
-            <span style={{ fontSize: 16, color: "#6B7280", marginTop: 4 }}>Reproducible</span>
+            <span style={{ fontSize: 48, fontWeight: 900, color: "#EF4444" }}>4</span>
+            <span style={{ fontSize: 16, color: "#6B7280", marginTop: 4 }}>Regions Served</span>
           </div>
         </div>
 

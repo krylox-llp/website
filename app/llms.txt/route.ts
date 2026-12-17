@@ -1,10 +1,10 @@
-import { getSitePages, SITE_URL, type SitePage } from "@/lib/site-pages";
+import { getSitePages, SITE_DESCRIPTION, SITE_URL, type SitePage } from "@/lib/site-pages";
 
 export const dynamic = "force-static";
 
 const INTRO = `# Krylox
 
-> MLOps & AI Inference Optimization Consulting. We make production AI models up to 10x faster and up to 60% cheaper.
+> ${SITE_DESCRIPTION}
 
 Krylox is an engineering-led consultancy specializing in MLOps and AI inference optimization. We embed with client teams, write the code, and own the outcome — from audit to production in weeks. Serving clients across EMEA, UAE, India, and the United States.`;
 

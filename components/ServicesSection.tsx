@@ -40,7 +40,7 @@ const SERVICES = [
       "Real-time data and concept drift detection",
       "Automated model validation pipelines",
       "Prediction quality dashboards with alerting",
-      "Zero-human retraining and redeployment",
+      "Automated retraining and redeployment pipelines",
     ],
   },
   {
@@ -61,7 +61,7 @@ const SERVICES = [
     num: "05",
     title: "Cloud Cost Optimization",
     tag: "Cost Engineering",
-    desc: "Right-sizing, spot instance strategies, and serving architecture tuning that cuts monthly GPU bills by up to 60%.",
+    desc: "Right-sizing, spot instance strategies, and serving architecture tuning, measured against your current monthly GPU bill.",
     bullets: [
       "Spot instance and preemptible GPU strategies",
       "Workload right-sizing and instance selection",
@@ -74,12 +74,12 @@ const SERVICES = [
     num: "06",
     title: "Managed GPU Hosting",
     tag: "Managed Infrastructure",
-    desc: "Deploy your optimized model on Krylox's own GPU fleet. Plans start from a single day, auto-scaling built in, 99.9% uptime SLA included.",
+    desc: "Deploy your optimized model on Krylox's own GPU fleet. Plans start from a single day, auto-scaling and live monitoring included.",
     bullets: [
       "Flexible billing, from as low as per day",
       "Krylox-managed GPU infrastructure",
       "Auto-scaling to match your traffic",
-      "99.9% uptime SLA with live monitoring",
+      "Live monitoring and incident response by Krylox",
       "Fully managed updates, patching, and security",
       "Works with any optimized model we deliver",
     ],
