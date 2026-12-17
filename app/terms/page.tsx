@@ -74,9 +74,9 @@ export default function TermsPage() {
             <h2>6. Warranties and disclaimers</h2>
             <p>
               Krylox warrants that services will be performed with reasonable skill and care.
-              Results such as latency improvements and cost reductions are documented outcomes from
-              prior engagements and are not guaranteed for every client, they depend on the
-              client&apos;s existing infrastructure and model architecture.
+              Results such as latency improvements and cost reductions depend on the
+              client&apos;s existing infrastructure and model architecture and are not
+              guaranteed.
             </p>
             <p>
               To the maximum extent permitted by law, Krylox disclaims all other warranties,

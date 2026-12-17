@@ -1,5 +1,6 @@
 import { FAQ_ITEMS } from "./faq";
 import type { PostMeta } from "./blog";
+import { SITE_DESCRIPTION } from "./site-pages";
 
 export const BASE_URL = "https://krylox.ai";
 
@@ -79,8 +80,7 @@ export const HOME_SCHEMA = {
       isPartOf: { "@id": WEBSITE_ID },
       about: { "@id": ORG_ID },
       primaryImageOfPage: { "@id": LOGO_ID },
-      description:
-        "Krylox LLP advises on MLOps strategy and inference architecture, and hosts models on our own GPU fleet. Up to 10× faster inference, up to 60% cost reduction.",
+      description: SITE_DESCRIPTION,
       datePublished: "2025-01-01",
       dateModified: "2026-04-20",
       inLanguage: "en",
@@ -92,19 +92,18 @@ export const HOME_SCHEMA = {
       url: BASE_URL,
       image: `${BASE_URL}/logo.png`,
       parentOrganization: { "@id": ORG_ID },
-      description:
-        "Specialist MLOps and AI inference optimization engineering firm. Up to 10× faster inference, up to 60% cost reduction. Managed GPU hosting available.",
+      description: SITE_DESCRIPTION,
       email: "hello@krylox.ai",
       areaServed: ["EMEA", "UAE", "India", "United States"],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "MLOps & AI Engineering Services",
         itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Inference Optimization", description: "INT8/FP16 quantization, TensorRT optimization, kernel fusion, and intelligent batching for up to 10× faster production inference." } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Inference Optimization", description: "INT8/FP16 quantization, TensorRT optimization, kernel fusion, and intelligent batching, benchmarked against your current production inference." } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "MLOps Pipeline Design", description: "End-to-end CI/CD for ML: automated training, evaluation, versioning, and deployment pipelines." } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Drift Protection", description: "Real-time data and concept drift detection with automated retraining and redeployment." } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Reproducibility Systems", description: "Immutable container builds, MLflow registry, and exact dependency management." } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cloud Cost Optimization", description: "GPU right-sizing, spot instance strategies, and model compression to reduce cloud ML spend by up to 60%." } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cloud Cost Optimization", description: "GPU right-sizing, spot instance strategies, and model compression to reduce cloud ML spend, measured against your baseline." } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Managed GPU Hosting", description: "Deploy your optimized model on Krylox GPU infrastructure. Plans start from a single day, pay only for what you use." } },
         ],
       },

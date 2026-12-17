@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import dynamic from "next/dynamic";
 import JsonLd from "@/components/JsonLd";
 import { BASE_URL, SITE_SCHEMA } from "@/lib/schema";
+import { SITE_DESCRIPTION } from "@/lib/site-pages";
 import "./globals.css";
 
 const CookieBanner = dynamic(() => import("@/components/CookieBanner"), { ssr: false });
@@ -29,8 +30,7 @@ export const metadata: Metadata = {
     default: "Krylox | MLOps & AI Inference Optimization Services",
     template: "%s | Krylox",
   },
-  description:
-    "Krylox LLP advises on MLOps strategy and inference architecture, and hosts models on our own GPU fleet. Serving EMEA, UAE, India, and the US.",
+  description: SITE_DESCRIPTION,
   keywords: [
     "MLOps engineering firm",
     "AI inference optimization",
@@ -71,14 +71,12 @@ export const metadata: Metadata = {
     url: BASE_URL,
     siteName: "Krylox",
     title: "Krylox | MLOps & AI Inference Optimization Services",
-    description:
-      "Production AI, done properly. Up to 10× faster inference, up to 60% cost reduction. Managed GPU hosting available.",
+    description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
     title: "Krylox | MLOps & AI Inference Optimization Services",
-    description:
-      "Production AI, done properly. Up to 10× faster inference, up to 60% cost reduction.",
+    description: SITE_DESCRIPTION,
   },
   icons: { icon: "/favicon.png", apple: "/favicon.png" },
   category: "technology",

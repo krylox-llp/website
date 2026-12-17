@@ -3,6 +3,10 @@ import { getAllPosts } from "@/lib/blog";
 
 export const SITE_URL = "https://krylox.ai";
 
+/** Canonical site description: meta, Open Graph, Twitter, JSON-LD and llms.txt all use this one string. */
+export const SITE_DESCRIPTION =
+  "Krylox LLP advises on MLOps strategy and inference architecture, and hosts models on our own GPU fleet. Serving EMEA, UAE, India, and the US.";
+
 type SitemapEntry = MetadataRoute.Sitemap[number];
 
 export type SitePage = {
