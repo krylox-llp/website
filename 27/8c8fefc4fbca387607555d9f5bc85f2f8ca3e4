@@ -1,0 +1,23 @@
+app/llms.txt/route.ts
+  s_fc826e8428ae24::t_e3b3a67f4ef5af 1,3,5,7,9,11,17,19,21,24-49
+app/sitemap.ts
+  s_fc826e8428ae24::t_cdfa183c21a60e 2,5-7
+lib/site-pages.ts
+  s_fc826e8428ae24::t_98e7b36fe2bd28 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "278c8fefc4fbca387607555d9f5bc85f2f8ca3e4",
+  "prompts": {},
+  "sessions": {
+    "s_fc826e8428ae24": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "70ed0fa7-27f2-493f-a061-4abcb9f8e52f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
