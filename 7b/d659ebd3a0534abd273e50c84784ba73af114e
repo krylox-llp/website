@@ -1,0 +1,34 @@
+app/page.tsx
+  s_b4ba64d0825bbb::t_c9404eaf416f2e 43-81,116-117,170,172-174,176,185-186,188,192,194,202-203,205,211,213,225,227,233,235,239,241-242,247,249,263,268-274,296-298
+components/Footer.tsx
+  s_b4ba64d0825bbb::t_4ea131804eb642 26
+  s_b4ba64d0825bbb::t_f3901269a3a23d 5-13,27-39
+app/globals.css
+  s_b4ba64d0825bbb::t_f3901269a3a23d 173-175
+components/ServicesSection.tsx
+  s_b4ba64d0825bbb::t_c9404eaf416f2e 247,255,267,278,280
+components/MLOpsAssessment.tsx
+  s_b4ba64d0825bbb::t_f3901269a3a23d 897-906
+lib/llms.ts
+  s_b4ba64d0825bbb::t_b7d58050464986 1-96
+app/llms-full.txt/route.ts
+  s_b4ba64d0825bbb::t_22ede0165002a7 1-9
+app/llms.txt/route.ts
+  s_b4ba64d0825bbb::t_3913866c622cf7 1,6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7bd659ebd3a0534abd273e50c84784ba73af114e",
+  "prompts": {},
+  "sessions": {
+    "s_b4ba64d0825bbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92db590b-e35c-41ec-97f0-faf8d7fad2ae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
