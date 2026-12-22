@@ -34,5 +34,9 @@ export function createRateLimiter({ limit, windowMs }: { limit: number; windowMs
 
 /** The caller's IP as reported by Vercel's edge, or "unknown". */
 export function clientIp(req: NextRequest): string {
-  return req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.ip || "unknown";
+  return (
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    req.headers.get("x-real-ip") ||
+    "unknown"
+  );
 }
