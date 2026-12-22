@@ -36,6 +36,8 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), payment=()" },
 ];
 
+import { fileURLToPath } from "node:url";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   /*
@@ -45,6 +47,8 @@ const nextConfig = {
    */
   images: { unoptimized: true },
   poweredByHeader: false,
+  // Pin the tracing root to this repo, so a lockfile in a parent directory isn't mistaken for the workspace root.
+  outputFileTracingRoot: fileURLToPath(new URL(".", import.meta.url)),
   experimental: {
     optimizePackageImports: ["next-mdx-remote", "gray-matter"],
   },
