@@ -40,12 +40,45 @@ const HOSTING_BENEFITS = [
   { title: "Reliability we own", desc: "Live monitoring and alerting, with Krylox handling incident response. Production reliability is our responsibility." },
 ];
 
-const TECH_ROWS = [
-  { cat: "Frameworks", chips: ["PyTorch", "TensorFlow", "JAX", "ONNX", "OpenVINO"] },
-  { cat: "Serving", chips: ["TensorRT", "vLLM", "Triton Inference Server", "KServe", "Ray Serve", "BentoML"] },
-  { cat: "MLOps", chips: ["MLflow", "Weights & Biases", "DVC", "Kubeflow", "Airflow", "Prefect"] },
-  { cat: "Cloud", chips: ["AWS SageMaker", "GCP Vertex AI", "Azure ML", "Kubernetes", "Docker"] },
-  { cat: "Monitoring", chips: ["Prometheus", "Grafana", "Evidently AI", "Arize", "OpenTelemetry"] },
+/* Each tool links to its official site or docs. */
+const TECH_ROWS: { cat: string; chips: { name: string; url: string }[] }[] = [
+  { cat: "Frameworks", chips: [
+    { name: "PyTorch", url: "https://pytorch.org/" },
+    { name: "TensorFlow", url: "https://www.tensorflow.org/" },
+    { name: "JAX", url: "https://docs.jax.dev/" },
+    { name: "ONNX", url: "https://onnx.ai/" },
+    { name: "OpenVINO", url: "https://docs.openvino.ai/" },
+  ] },
+  { cat: "Serving", chips: [
+    { name: "TensorRT", url: "https://developer.nvidia.com/tensorrt" },
+    { name: "vLLM", url: "https://docs.vllm.ai/" },
+    { name: "Triton Inference Server", url: "https://github.com/triton-inference-server/server" },
+    { name: "KServe", url: "https://kserve.github.io/website/" },
+    { name: "Ray Serve", url: "https://docs.ray.io/en/latest/serve/index.html" },
+    { name: "BentoML", url: "https://github.com/bentoml/BentoML" },
+  ] },
+  { cat: "MLOps", chips: [
+    { name: "MLflow", url: "https://mlflow.org/" },
+    { name: "Weights & Biases", url: "https://wandb.ai/" },
+    { name: "DVC", url: "https://dvc.org/" },
+    { name: "Kubeflow", url: "https://www.kubeflow.org/" },
+    { name: "Airflow", url: "https://airflow.apache.org/" },
+    { name: "Prefect", url: "https://www.prefect.io/" },
+  ] },
+  { cat: "Cloud", chips: [
+    { name: "AWS SageMaker", url: "https://aws.amazon.com/sagemaker/" },
+    { name: "GCP Vertex AI", url: "https://cloud.google.com/vertex-ai" },
+    { name: "Azure ML", url: "https://azure.microsoft.com/en-us/products/machine-learning" },
+    { name: "Kubernetes", url: "https://kubernetes.io/" },
+    { name: "Docker", url: "https://www.docker.com/" },
+  ] },
+  { cat: "Monitoring", chips: [
+    { name: "Prometheus", url: "https://prometheus.io/" },
+    { name: "Grafana", url: "https://grafana.com/" },
+    { name: "Evidently AI", url: "https://www.evidentlyai.com/" },
+    { name: "Arize", url: "https://arize.com/" },
+    { name: "OpenTelemetry", url: "https://opentelemetry.io/" },
+  ] },
 ];
 
 /* ── Shared style helpers ── */
@@ -80,8 +113,8 @@ export default function Home() {
               Your AI in production.<br /><span style={{ color: "white", opacity: 0.7 }}>Fast, cost-efficient, and drift-proof.</span>
             </h1>
 
-            <p style={{ fontSize: "18px", color: "rgba(255,255,255,0.5)", maxWidth: "520px", lineHeight: 1.7, marginBottom: "48px" }}>
-              Krylox engineers MLOps pipelines and optimizes inference, then hosts your models on our own GPU fleet, billed by the day.
+            <p style={{ fontSize: "18px", color: "rgba(255,255,255,0.5)", maxWidth: "680px", lineHeight: 1.7, marginBottom: "48px" }}>
+              Krylox LLP is an MLOps and AI inference engineering firm. We optimize model serving (quantization, TensorRT, batching), build CI/CD pipelines for training and deployment, and add drift monitoring, inside your own AWS, GCP or Azure account. We can also host your model on our GPU fleet, billed by the day with a one-day minimum. We work with teams in EMEA, the UAE, India and the US.
             </p>
 
             <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
@@ -134,13 +167,13 @@ export default function Home() {
             <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", padding: "36px" }}>
               <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "20px", fontWeight: 600, color: "white", lineHeight: 1.4, marginBottom: "20px", letterSpacing: "-0.02em" }}>&ldquo;It works on my machine&rdquo; is a strategy failure waiting to happen.</div>
               <div style={{ fontSize: "12px", color: "rgba(255,255,255,0.25)", fontWeight: 500, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "4px" }}>What we deploy by default</div>
-              <div>
+              <ul>
                 {["Live statistical drift monitoring, always on", "Automated retraining, no human in the loop", "Immutable containers, survives people, laptops, time", "Full observability: traces, logs, prediction metrics", "Canary deploys with automatic rollback"].map((item, i) => (
-                  <div key={item} style={{ display: "flex", alignItems: "center", gap: "14px", padding: "16px 0", borderBottom: i < 4 ? "1px solid rgba(255,255,255,0.07)" : "none", fontSize: "14px", color: "rgba(255,255,255,0.65)" }}>
-                    <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "rgba(255,255,255,0.3)", flexShrink: 0, display: "inline-block" }} />{item}
-                  </div>
+                  <li key={item} style={{ display: "flex", alignItems: "center", gap: "14px", padding: "16px 0", borderBottom: i < 4 ? "1px solid rgba(255,255,255,0.07)" : "none", fontSize: "14px", color: "rgba(255,255,255,0.65)" }}>
+                    <span aria-hidden="true" style={{ width: "6px", height: "6px", borderRadius: "50%", background: "rgba(255,255,255,0.3)", flexShrink: 0, display: "inline-block" }} />{item}
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           </div>
         </div>
@@ -149,16 +182,16 @@ export default function Home() {
         <section id="why" className="rsp-section" style={S.section("var(--off-white)")}>
           <div style={S.inner()}>
             <div className="eyebrow reveal">Why Krylox</div>
-            <h2 className="reveal d1" style={S.h2()}>What separates us<br />from generalist agencies.</h2>
-            <div className="rsp-why-grid">
+            <h2 className="reveal d1" style={S.h2()}>What separates us<br />from generalist agencies?</h2>
+            <ul className="rsp-why-grid">
               {WHY.map((w, i) => (
-                <div key={w.num} className={`why-card reveal${i % 3 > 0 ? ` d${i % 3}` : ""}`}>
+                <li key={w.num} className={`why-card reveal${i % 3 > 0 ? ` d${i % 3}` : ""}`}>
                   <div className="wc-num">{w.num}</div>
                   <div className="wc-title">{w.title}</div>
                   <p className="wc-desc">{w.desc}</p>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
@@ -166,18 +199,18 @@ export default function Home() {
         <section id="process" className="rsp-section" style={S.section("white")}>
           <div style={S.inner()}>
             <div className="eyebrow reveal">How We Work</div>
-            <h2 className="reveal d1" style={S.h2()}>From audit<br />to live production.</h2>
-            <div className="rsp-process-grid">
+            <h2 className="reveal d1" style={S.h2()}>How does an engagement<br />work?</h2>
+            <ol className="rsp-process-grid">
               {PROCESS.map((p, i) => (
-                <div key={p.num} className={`reveal${i > 0 ? ` d${i}` : ""}`} style={{ position: "relative" }}>
+                <li key={p.num} className={`reveal${i > 0 ? ` d${i}` : ""}`} style={{ position: "relative" }}>
                   {i < PROCESS.length - 1 && <div className="rsp-process-connector" style={{ position: "absolute", top: "20px", right: "-24px", width: "48px", height: "1px", background: "var(--border)" }} />}
                   <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", color: "#9a9a96", marginBottom: "20px" }}>{p.step}</div>
                   <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "56px", fontWeight: 700, color: "#e2e2e0", lineHeight: 1, marginBottom: "20px", letterSpacing: "-0.04em" }}>{p.num}</div>
                   <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "18px", fontWeight: 700, color: "var(--black)", marginBottom: "10px" }}>{p.title}</div>
                   <p style={{ fontSize: "13.5px", color: "#5a5a56", lineHeight: 1.7 }}>{p.desc}</p>
-                </div>
+                </li>
               ))}
-            </div>
+            </ol>
           </div>
         </section>
 
@@ -189,31 +222,31 @@ export default function Home() {
             <p className="reveal d2" style={{ ...S.lead(), marginTop: "16px" }}>No reserved instances. Deploy your optimized model on Krylox infrastructure, plans start from a single day.</p>
 
             <div className="rsp-hosting-grid">
-              <div style={{ border: "1px solid var(--border)" }}>
+              <ol style={{ border: "1px solid var(--border)" }}>
                 {HOSTING_STEPS.map((step, i) => (
-                  <div key={step.n} className={`reveal${i > 0 ? ` d${i}` : ""}`} style={{ padding: "32px 36px", borderBottom: i < 2 ? "1px solid var(--border)" : "none", display: "flex", gap: "24px", alignItems: "flex-start" }}>
+                  <li key={step.n} className={`reveal${i > 0 ? ` d${i}` : ""}`} style={{ padding: "32px 36px", borderBottom: i < 2 ? "1px solid var(--border)" : "none", display: "flex", gap: "24px", alignItems: "flex-start" }}>
                     <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "13px", fontWeight: 700, color: "var(--black)", minWidth: "28px", marginTop: "2px" }}>{step.n}</div>
                     <div>
                       <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "16px", fontWeight: 700, color: "var(--black)", marginBottom: "8px" }}>{step.title}</div>
                       <p style={{ fontSize: "14px", color: "#5a5a56", lineHeight: 1.65 }}>{step.desc}</p>
                     </div>
-                  </div>
+                  </li>
                 ))}
-              </div>
+              </ol>
 
               <div className="reveal d1" style={{ background: "var(--black)", padding: "48px 44px" }}>
                 <div style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.12em", color: "rgba(255,255,255,0.4)", marginBottom: "20px" }}>Why host with Krylox</div>
-                <div style={{ display: "flex", flexDirection: "column", gap: "20px", marginBottom: "40px" }}>
+                <ul style={{ display: "flex", flexDirection: "column", gap: "20px", marginBottom: "40px" }}>
                   {HOSTING_BENEFITS.map(b => (
-                    <div key={b.title} style={{ display: "flex", gap: "16px", alignItems: "flex-start" }}>
-                      <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "rgba(255,255,255,0.3)", flexShrink: 0, marginTop: "7px", display: "inline-block" }} />
+                    <li key={b.title} style={{ display: "flex", gap: "16px", alignItems: "flex-start" }}>
+                      <span aria-hidden="true" style={{ width: "6px", height: "6px", borderRadius: "50%", background: "rgba(255,255,255,0.3)", flexShrink: 0, marginTop: "7px", display: "inline-block" }} />
                       <div>
                         <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "15px", fontWeight: 700, color: "white", marginBottom: "4px" }}>{b.title}</div>
                         <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.4)", lineHeight: 1.6 }}>{b.desc}</p>
                       </div>
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
                 <a href="#contact"
                   style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "white", color: "var(--black)", padding: "14px 28px", fontWeight: 700, fontSize: "14px", fontFamily: "var(--font-ibm-plex-sans)", textDecoration: "none" }}>
                   Get a hosting quote →
@@ -227,14 +260,18 @@ export default function Home() {
         <section id="tech" className="rsp-section" style={S.section("var(--off-white)")}>
           <div style={S.inner()}>
             <div className="eyebrow reveal">Tech Stack</div>
-            <h2 className="reveal d1" style={S.h2()}>The tools in our production stack.</h2>
+            <h2 className="reveal d1" style={S.h2()}>What&apos;s in our production stack?</h2>
             <div style={{ marginTop: "56px" }}>
               {TECH_ROWS.map((row, i) => (
                 <div key={row.cat} className={`rsp-tech-row reveal${i > 0 ? ` d${Math.min(i, 3)}` : ""}`} style={{ borderTop: "1px solid var(--border)", borderBottom: i === TECH_ROWS.length - 1 ? "1px solid var(--border)" : "none" }}>
                   <div style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", color: "#9a9a96" }}>{row.cat}</div>
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: "7px" }}>
-                    {row.chips.map(chip => <span key={chip} className="chip">{chip}</span>)}
-                  </div>
+                  <ul style={{ display: "flex", flexWrap: "wrap", gap: "7px" }}>
+                    {row.chips.map(chip => (
+                      <li key={chip.name}>
+                        <a href={chip.url} target="_blank" rel="noopener noreferrer" className="chip">{chip.name}</a>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>
@@ -256,7 +293,9 @@ export default function Home() {
                   {[{ label: "Email", value: "hello@krylox.ai" }, { label: "Availability", value: "EMEA · UAE · India · US" }, { label: "Response time", value: "Within 24 hours" }].map(item => (
                     <div key={item.label}>
                       <div style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", color: "rgba(255,255,255,0.25)" }}>{item.label}</div>
-                      <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "16px", fontWeight: 600, color: "white", marginTop: "4px" }}>{item.value}</div>
+                      <div style={{ fontFamily: "var(--font-ibm-plex-sans)", fontSize: "16px", fontWeight: 600, color: "white", marginTop: "4px" }}>
+                        {item.label === "Email" ? <a href={`mailto:${item.value}`} style={{ color: "inherit", textDecoration: "none" }}>{item.value}</a> : item.value}
+                      </div>
                     </div>
                   ))}
                 </div>

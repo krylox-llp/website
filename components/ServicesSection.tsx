@@ -244,7 +244,7 @@ export default function ServicesSection() {
                 >
                   {s.desc}
                 </p>
-                <div
+                <ul
                   style={{
                     display: "flex",
                     flexDirection: "column",
@@ -252,7 +252,7 @@ export default function ServicesSection() {
                   }}
                 >
                   {s.bullets.map((b) => (
-                    <div
+                    <li
                       key={b}
                       style={{
                         display: "flex",
@@ -264,6 +264,7 @@ export default function ServicesSection() {
                       }}
                     >
                       <span
+                        aria-hidden="true"
                         style={{
                           color: "#9a9a96",
                           fontWeight: 700,
@@ -274,9 +275,9 @@ export default function ServicesSection() {
                         →
                       </span>
                       {b}
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             ))}
           </div>

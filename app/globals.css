@@ -170,7 +170,9 @@
   font-weight: 500;
   color: #2a2a28;
   font-family: var(--font-ibm-plex-sans), sans-serif;
-  cursor: default;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
   transition: border-color 0.18s, color 0.18s;
 }
 .chip:hover { border-color: var(--black); color: var(--black); }
