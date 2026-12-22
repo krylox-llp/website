@@ -2,14 +2,11 @@ import type { Metadata } from "next";
 import { Inter, IBM_Plex_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import dynamic from "next/dynamic";
 import JsonLd from "@/components/JsonLd";
+import ConsentWidgets from "@/components/ConsentWidgets";
 import { BASE_URL, SITE_SCHEMA } from "@/lib/schema";
 import { SITE_DESCRIPTION } from "@/lib/site-pages";
 import "./globals.css";
-
-const CookieBanner = dynamic(() => import("@/components/CookieBanner"), { ssr: false });
-const ApolloTracker = dynamic(() => import("@/components/ApolloTracker"), { ssr: false });
 
 const inter = Inter({
   subsets: ["latin"],
@@ -88,10 +85,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body suppressHydrationWarning>
         <JsonLd data={SITE_SCHEMA} />
         {children}
-        <CookieBanner />
         <Analytics />
         <SpeedInsights />
-        <ApolloTracker />
+        <ConsentWidgets />
       </body>
     </html>
   );
