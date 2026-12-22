@@ -1,0 +1,19 @@
+tsconfig.json
+  s_b4ba64d0825bbb::t_f337615a0ae46a 3-7,19-29,31-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf302618bde692a8b23c42845553bcabb0ec6ede",
+  "prompts": {},
+  "sessions": {
+    "s_b4ba64d0825bbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92db590b-e35c-41ec-97f0-faf8d7fad2ae",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jagadeesh J <jagadeesh@krylox.ai>"
+    }
+  }
+}
