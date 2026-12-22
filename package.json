@@ -13,13 +13,12 @@
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
     "gray-matter": "^4.0.3",
-    "next": "14.2.5",
+    "next": "^14.2.35",
     "next-mdx-remote": "^6.0.0",
     "react": "^18",
     "react-dom": "^18",
     "remark-gfm": "^4.0.1",
-    "resend": "^6.12.1",
-    "sharp": "^0.34.5"
+    "resend": "^6.12.1"
   },
   "devDependencies": {
     "@types/node": "^20",
