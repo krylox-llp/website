@@ -2,6 +2,15 @@
 
 import Image from "next/image";
 
+const LINKS: { label: string; href: string; external?: boolean }[] = [
+  { label: "Contact", href: "/#contact" },
+  { label: "hello@krylox.ai", href: "mailto:hello@krylox.ai" },
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Terms", href: "/terms" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/krylox", external: true },
+  { label: "GitHub", href: "https://github.com/krylox-llp", external: true },
+];
+
 export default function Footer() {
   return (
     <footer className="rsp-footer" style={{ background: "white", borderTop: "1px solid var(--border)" }}>
@@ -14,24 +23,20 @@ export default function Footer() {
           © {new Date().getFullYear()} Krylox LLP. All rights reserved.
         </span>
 
-        <div style={{ display: "flex", gap: "24px" }}>
-          <a href="/privacy" style={{ fontSize: "12.5px", color: "#9a9a96", textDecoration: "none", transition: "color .2s" }}
-            onMouseOver={e => (e.currentTarget.style.color = "var(--black)")}
-            onMouseOut={e => (e.currentTarget.style.color = "#9a9a96")}>
-            Privacy Policy
-          </a>
-          <a href="/terms" style={{ fontSize: "12.5px", color: "#9a9a96", textDecoration: "none", transition: "color .2s" }}
-            onMouseOver={e => (e.currentTarget.style.color = "var(--black)")}
-            onMouseOut={e => (e.currentTarget.style.color = "#9a9a96")}>
-            Terms
-          </a>
-          <a href="https://www.linkedin.com/company/krylox" target="_blank" rel="noopener noreferrer"
-            style={{ fontSize: "12.5px", color: "#9a9a96", textDecoration: "none", transition: "color .2s" }}
-            onMouseOver={e => (e.currentTarget.style.color = "var(--black)")}
-            onMouseOut={e => (e.currentTarget.style.color = "#9a9a96")}>
-            LinkedIn
-          </a>
-        </div>
+        <nav aria-label="Footer" style={{ display: "flex", gap: "24px", flexWrap: "wrap", justifyContent: "center" }}>
+          {LINKS.map(({ label, href, external }) => (
+            <a
+              key={label}
+              href={href}
+              {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              style={{ fontSize: "12.5px", color: "#9a9a96", textDecoration: "none", transition: "color .2s" }}
+              onMouseOver={e => (e.currentTarget.style.color = "var(--black)")}
+              onMouseOut={e => (e.currentTarget.style.color = "#9a9a96")}
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
       </div>
     </footer>
   );

@@ -894,7 +894,16 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
               marginBottom: "48px",
             }}
           >
-            Based on the Microsoft MLOps Maturity Model. Answer 8 questions
+            Based on the{" "}
+            <a
+              href="https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/mlops-maturity-model"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "inherit", textDecoration: "underline" }}
+            >
+              Microsoft MLOps Maturity Model
+            </a>
+            . Answer 8 questions
             about your team, pipeline, and tooling - get an honest assessment of
             your current level and a concrete roadmap to the next one.
           </p>
